@@ -1,0 +1,8 @@
+{
+  "name": "Sample Theme",
+  "version": "1.0.0",
+  "minAppVersion": "0.1.16",
+  "author": "Froots",
+  "authorUrl": "https://froots.ai",
+  "modes": ["light", "dark"]
+}

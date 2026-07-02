@@ -1,0 +1,44 @@
+/*
+ * Froots Sample Theme — override CSS variables; the whole UI follows.
+ *
+ * Scopes:
+ *   :root            — both color schemes
+ *   :root:not(.dark) — light mode only
+ *   .dark            — dark mode only
+ *
+ * ── Core surfaces (start here — these carry the whole app) ──────────────
+ *   --shell   window background / sidebar gutter
+ *   --panel   main content background
+ *   --card-1  raised card
+ *   --card-2  recessed card
+ *   --ink     foreground text (black in light, white in dark)
+ *   --brand   accent — note the user's Settings → General accent choice
+ *             overwrites this at runtime; don't rely on it.
+ *
+ * ── Palette (chips, icons, callouts) ────────────────────────────────────
+ *   --grey|yellow|orange|red|pink|purple|blue|ice|teal|lime
+ *   each as -primary (saturated glyphs/active) and -tag (subtle bg).
+ *
+ * ── Shape tiers ─────────────────────────────────────────────────────────
+ *   --shape-primary / --shape-secondary / --shape-tertiary
+ *   hover overlays: --shape-highlight-light / -medium / -dark
+ *
+ * ── shadcn component variables (oklch) ──────────────────────────────────
+ *   --background --foreground --card --popover --primary --secondary
+ *   --muted --accent --destructive --border --input --ring --radius
+ *   --sidebar-* … (see the app's index.css for the full list)
+ */
+
+:root:not(.dark) {
+  --shell:  #F2EFE9;
+  --panel:  #FFFDF8;
+  --card-1: #FAF7F0;
+  --card-2: #ECE7DC;
+}
+
+.dark {
+  --shell:  #1E2228;
+  --panel:  #161A1F;
+  --card-1: #1F242B;
+  --card-2: #1A1F25;
+}
